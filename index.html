@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Havodagi Kimyoviy Karroziya - Kimyoviy Jarayonlar va Yechimlar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-flask"></i>
+                    <span>Kimyoviy Karroziya</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#bosh-sahifa">Bosh Sahifa</a></li>
+                    <li><a href="#kimyoviy-jarayonlar">Kimyoviy Jarayonlar</a></li>
+                    <li><a href="#reaktsiyalar">Reaktsiyalar</a></li>
+                    <li><a href="#molekular-diagrammalar">Molekular Diagrammalar</a></li>
+                    <li><a href="#jamoa">Jamoa</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="bosh-sahifa" class="hero">
+            <div class="hero-content">
+                <h1>Havodagi Kimyoviy Karroziya Jarayonlari</h1>
+                <p>Atmosferadagi kimyoviy reaktsiyalar va ularning oldini olish usullari</p>
+                <div class="hero-buttons">
+                    <a href="#reaktsiyalar" class="btn-primary">Kimyoviy Reaktsiyalar</a>
+                    <a href="#molekular-diagrammalar" class="btn-secondary">Molekular Diagrammalar</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="molecular-animation">
+                    <div class="molecule">H₂O</div>
+                    <div class="molecule">CO₂</div>
+                    <div class="molecule">SO₂</div>
+                    <div class="molecule">NOₓ</div>
+                    <div class="molecule">O₃</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kimyoviy-jarayonlar" class="about">
+            <div class="container">
+                <h2>Havodagi Kimyoviy Karroziya Jarayonlari</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <i class="fas fa-atom"></i>
+                        <h3>Oksidlanish</h3>
+                        <p>Metalarning atmosferadagi kislorod bilan kimyoviy reaktsiyaga kirishishi. Temir (Fe) + Kislorod (O₂) → Temir oksidi (Fe₂O₃)</p>
+                        <div class="chemical-equation">
+                            <strong>4Fe + 3O₂ → 2Fe₂O₃</strong>
+                        </div>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-vial"></i>
+                        <h3>Kislotali Yomg'ir</h3>
+                        <p>SO₂ va NOₓ gazlarining suv bilan reaktsiyasi natijasida kislotali yomg'ir hosil bo'lishi. pH darajasi 4.0-5.0 gacha kamayadi</p>
+                        <div class="chemical-equation">
+                            <strong>SO₂ + H₂O → H₂SO₃</strong><br>
+                            <strong>2NO₂ + H₂O → HNO₃ + HNO₂</strong>
+                        </div>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-microscope"></i>
+                        <h3>Elektrokimyoviy Korroziya</h3>
+                        <p>Elektr tokining ta'siri ostida metallarning tezroq yemirilishi. Galvanik elementlar hosil bo'ladi</p>
+                        <div class="chemical-equation">
+                            <strong>Fe → Fe²⁺ + 2e⁻ (anod)</strong><br>
+                            <strong>O₂ + 2H₂O + 4e⁻ → 4OH⁻ (katod)</strong>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-info">
+                    <h3>Korroziyaning Asosiy Sabablari</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <h4>🌡️ Harorat</h4>
+                            <p>Harorat ko'tarilganda kimyoviy reaktsiyalar tezlashadi. Har 10°C harorat ko'tarilishi reaktsiya tezligini 2 baravar oshiradi</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>💧 Namlik</h4>
+                            <p>Nisbiy namlik 60% dan yuqori bo'lganda korroziya intensivligi keskin oshadi</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>🧂 Tuzlar</h4>
+                            <p>Dengiz havosi va qishloq xo'jaligida ishlatiladigan tuzlar metallarni tezroq yemiradi</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>🏭 Sanoat chiqindilari</h4>
+                            <p>SO₂, NOₓ, H₂S, CO₂ gazlari kislotali muhit hosil qiladi va korroziyani tezlashtiradi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reaktsiyalar" class="methods">
+            <div class="container">
+                <h2>Kimyoviy Yechimlar va Usullar</h2>
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Katalitik Konvertorlar</h3>
+                        <p>Zararli gazlarni zararsiz birikmalarga aylantiruvchi katalizatorlar. Avtomobil va sanoat chiqindilarini tozalashda qo'llaniladi</p>
+                        <ul>
+                            <li>Platin katalizatorlar - CO ni CO₂ ga aylantiradi</li>
+                            <li>Palladiy qotishmalari - NOₓ ni N₂ ga kamaytiradi</li>
+                            <li>Rodiy oksidlari - uchvunlarni oksidlaydi</li>
+                        </ul>
+                        <div class="chemical-equation">
+                            <strong>2CO + O₂ → 2CO₂</strong><br>
+                            <strong>2NO → N₂ + O₂</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-spray-can"></i>
+                        </div>
+                        <h3>Kimyoviy Neytrallash</h3>
+                        <p>Kislotali moddalarni neytrallovchi kimyoviy reagentlar qo'llash. Sanoat chiqindilarini tozalash va havoni tiklash</p>
+                        <ul>
+                            <li>Kalsiy karbonat (CaCO₃) - kislotali yomg'irni neytrallaydi</li>
+                            <li>Natriy gidroksid (NaOH) - kislotali gazlarni yutadi</li>
+                            <li>Ammuniy sulfat ((NH₄)₂SO₄) - NOₓ ni bog'laydi</li>
+                        </ul>
+                        <div class="chemical-equation">
+                            <strong>CaCO₃ + H₂SO₄ → CaSO₄ + CO₂ + H₂O</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-filter"></i>
+                        </div>
+                        <h3>Molekulyar Filtrlar</h3>
+                        <p>Molekulyar darajada gazlarni tozalaydigan zamonaviy filtr tizimlari. Nanotexnologiya asosida ishlaydi</p>
+                        <ul>
+                            <li>Activiylangan uglerod - organik birikmalarni yutadi</li>
+                            <li>Zeolit filtrlar - molekulalarni o'lchamiga saralaydi</li>
+                            <li>Membran texnologiyasi - gazlarni ajratib oladi</li>
+                        </ul>
+                        <div class="chemical-equation">
+                            <strong>C + SO₂ → C-SO₂ (adsorbsiya)</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Elektrostatik Tozalash</h3>
+                        <p>Zarrachalarni elektr maydoni orqali ushlab qolish va tozalash. Katta sanoat korxonalari uchun samarali</p>
+                        <ul>
+                            <li>Korona zaryadi - zarrachalarni ionlaydi</li>
+                            <li>Elektrostatik presipitator - zaryadlangan zarrachalarni yig'di</li>
+                            <li>Zaryadlangan filtrlar - mayda zarrachalarni ushlaydi</li>
+                        </ul>
+                        <div class="chemical-equation">
+                            <strong>Zarracha + e⁻ → Zarracha⁻ (ionlash)</strong>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="prevention-methods">
+                    <h3>Korroziyani Oldini Olish Usullari</h3>
+                    <div class="prevention-grid">
+                        <div class="prevention-item">
+                            <h4>🛡️ Himoya Qoplamlari</h4>
+                            <p>Bo'yoqlar, laklar, galvanik qoplamalar metall sirtini havodan ajratib turadi</p>
+                            <ul>
+                                <li>Zink qoplamasi (galvanizatsiya)</li>
+                                <li>Polymer qoplamalar</li>
+                                <li>Keramik qoplamalar</li>
+                            </ul>
+                        </div>
+                        <div class="prevention-item">
+                            <h4>💊 Inhibitorlar</h4>
+                            <p>Korroziya tezligini kamaytiruvchi kimyoviy moddalar. Suv va yoqilg'ilarga qo'shiladi</p>
+                            <ul>
+                                <li>Natriy nitrit (NaNO₂)</li>
+                                <li>Benzotriazol</li>
+                                <li>Fosfatlar</li>
+                            </ul>
+                        </div>
+                        <div class="prevention-item">
+                            <h4>🔬 Qotishmalar</h4>
+                            <p>Muqobil metallar qo'shib korroziyaga chidamli qotishmalar hosil qilish</p>
+                            <ul>
+                                <li>Nikel qotishmalari</li>
+                                <li>Xrom qotishmalari</li>
+                                <li>Titan qotishmalari</li>
+                            </ul>
+                        </div>
+                        <div class="prevention-item">
+                            <h4>🌿 Ekologik Usullar</h4>
+                            <p>Tabiiy usullar bilan muhitni tozalash va korroziyani kamaytirish</p>
+                            <ul>
+                                <li>Yashil maydonlar ko'paytirish</li>
+                                <li>Sanoat chiqindilarini kamaytirish</li>
+                                <li>Toza energiyadan foydalanish</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="molekular-diagrammalar" class="diagrams">
+            <div class="container">
+                <h2>Molekular Diagrammalar va Kimyoviy Tahlil</h2>
+                <div class="diagram-grid">
+                    <div class="diagram-card">
+                        <h3>Havodagi Kimyoviy Birikmalar</h3>
+                        <div class="pollution-chart">
+                            <div class="chart-item">
+                                <div class="chart-bar" style="width: 35%; background: #e74c3c;">
+                                    <span>CO₂ - 35%</span>
+                                </div>
+                            </div>
+                            <div class="chart-item">
+                                <div class="chart-bar" style="width: 25%; background: #3498db;">
+                                    <span>NOₓ - 25%</span>
+                                </div>
+                            </div>
+                            <div class="chart-item">
+                                <div class="chart-bar" style="width: 20%; background: #f39c12;">
+                                    <span>SO₂ - 20%</span>
+                                </div>
+                            </div>
+                            <div class="chart-item">
+                                <div class="chart-bar" style="width: 20%; background: #9b59b6;">
+                                    <span>Boshqa - 20%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="diagram-card">
+                        <h3>Kimyoviy Yechimlar Samaradorligi</h3>
+                        <div class="circular-progress">
+                            <div class="progress-item">
+                                <div class="progress-circle" data-progress="85">
+                                    <span>85%</span>
+                                </div>
+                                <p>Katalitik konvertorlar</p>
+                            </div>
+                            <div class="progress-item">
+                                <div class="progress-circle" data-progress="75">
+                                    <span>75%</span>
+                                </div>
+                                <p>Neytrallash reagentlari</p>
+                            </div>
+                            <div class="progress-item">
+                                <div class="progress-circle" data-progress="90">
+                                    <span>90%</span>
+                                </div>
+                                <p>Molekulyar filtrlar</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="diagram-card">
+                        <h3>Kimyoviy Tarkibning O'zgarishi</h3>
+                        <div class="line-chart">
+                            <div class="chart-legend">
+                                <span class="legend-item"><span style="background: #e74c3c;"></span>2020</span>
+                                <span class="legend-item"><span style="background: #3498db;"></span>2022</span>
+                                <span class="legend-item"><span style="background: #2ecc71;"></span>2024</span>
+                            </div>
+                            <div class="chart-lines">
+                                <div class="chart-line" style="height: 80%; background: #e74c3c;"></div>
+                                <div class="chart-line" style="height: 60%; background: #3498db;"></div>
+                                <div class="chart-line" style="height: 40%; background: #2ecc71;"></div>
+                            </div>
+                            <p>Havodagi kimyoviy ifloslanish darajasi kamaymoqda</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="interactive-diagram">
+                    <h3>Interaktiv Kimyoviy Reaktsiya Jarayoni</h3>
+                    <div class="process-diagram">
+                        <div class="process-step" data-step="1">
+                            <i class="fas fa-atom"></i>
+                            <span>Gaz chiqindilari</span>
+                        </div>
+                        <div class="process-arrow">→</div>
+                        <div class="process-step" data-step="2">
+                            <i class="fas fa-flask"></i>
+                            <span>Kimyoviy reaktsiya</span>
+                        </div>
+                        <div class="process-arrow">→</div>
+                        <div class="process-step" data-step="3">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span>Korroziya</span>
+                        </div>
+                        <div class="process-arrow">→</div>
+                        <div class="process-step" data-step="4">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Neytrallash</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="jamoa" class="team">
+            <div class="container">
+                <h2>Loyiha Jamoasi</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Jorayeva Ibodat</h3>
+                        <p>Project Manager</p>
+                        <div class="member-social">
+                            <i class="fab"></i>
+                            <i class="fab"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="member-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Suyunova Sevara</h3>
+                        <p>Content Creator</p>
+                        <div class="member-social">
+                            <i class="fab"></i>
+                            <i class="fab"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="member-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Jasurbekova Og'iltosh</h3>
+                        <p>Web Developer</p>
+                        <div class="member-social">
+                            <i class="fab"></i>
+                            <i class="fab"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
